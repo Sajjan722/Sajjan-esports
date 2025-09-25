@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>UK E-Sports League - Welcome</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Gamer Background -->
+    <style>
+        body {
+            background: linear-gradient(135deg, #16181a 0%, #23272b 100%);
+            color: #f5f5f5;
+            min-height: 100vh;
+            font-family: 'Segoe UI', 'Arial', sans-serif;
+        }
+        .gamer-card {
+            background: rgba(38,50,56,0.8);
+            border-radius: 1rem;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.8);
+            border: 2px solid #00ffea;
+            transition: transform 0.2s;
+        }
+        .gamer-card:hover {
+            transform: scale(1.03);
+            border-color: #ff00cc;
+        }
+        .btn-gamer {
+            background: linear-gradient(90deg,#00ffea 0%, #ff00cc 100%);
+            color: #23272b;
+            border: none;
+            font-weight: bold;
+            box-shadow: 0 0 8px #00ffea80;
+        }
+        .btn-gamer:hover {
+            background: linear-gradient(90deg,#ff00cc 0%, #00ffea 100%);
+            color: #fff;
+        }
+        .logo {
+            font-size: 2.5rem;
+            font-weight: 900;
+            letter-spacing: 1px;
+            color: #00ffea;
+            text-shadow: 0 2px 8px #000;
+        }
+        .subtitle {
+            color: #ff00cc;
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+        }
+        .footer {
+            color: #aaa;
+            font-size: 1rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container py-5">
+        <div class="row justify-content-center align-items-center">
+            <div class="col-md-8">
+                <div class="gamer-card p-5 text-center">
+                    <div class="logo mb-2">
+                        <i class="bi bi-controller"></i> UK E-Sports League
+                    </div>
+                    <div class="subtitle mb-4">
+                        Level Up Your Game. Join, Compete, Win Merch!
+                    </div>
+                    <img src="https://img.icons8.com/color/96/000000/game-controller.png"
+                         alt="Gamer Icon" class="mb-4" style="filter:drop-shadow(0 4px 20px #00ffea90);">
+                    <p class="mb-4 fs-5">
+                        Welcome to the UK E-Sports League web portal.<br>
+                        <span class="text-info">Register for exclusive merchandise, compete in epic tournaments, and track your stats!</span>
+                    </p>
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <a href="register_form.html" class="btn btn-gamer btn-lg px-4">Register for Merchandise</a>
+                        <a href="admin_login.html" class="btn btn-gamer btn-lg px-4">Admin Login</a>
+                    </div>
+                </div>
+                <div class="footer mt-4">
+                    &copy; 2025 UK E-Sports League &mdash; Powered by Gamers, for Gamers.
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</body>
+</html>
